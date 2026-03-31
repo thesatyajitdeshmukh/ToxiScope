@@ -1,0 +1,4 @@
+ToxiScope — Balanced Training Results
+========================================
+Epoch 1 | train_loss=0.1269, macro_f1=0.3935, roc_auc=0.0000
+Epoch 2 | train_loss=0.0556, macro_f1=0.4024, roc_auc=0.0000
