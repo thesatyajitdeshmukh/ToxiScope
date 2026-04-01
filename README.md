@@ -17,7 +17,7 @@ The system leverages a fine-tuned RoBERTa model to classify text into multiple t
 
 ## Try It Live
 
-👉 [Click Here to View Live Demo](https://huggingface.co/spaces)
+👉 [Click Here to View Live Demo](https://huggingface.co/spaces/thesatyajit/ToxiScope)
 
 ---
 
